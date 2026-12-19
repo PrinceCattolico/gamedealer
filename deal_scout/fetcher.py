@@ -1,5 +1,3 @@
-"""HTTP client for the CheapShark PC game deals API."""
-
 from __future__ import annotations
 
 import json
@@ -20,7 +18,6 @@ def _get_json(url: str, timeout: int = 15) -> Any:
 
 
 def fetch_stores(api_base: str | None = None) -> list[dict[str, Any]]:
-    """Fetch store metadata from CheapShark."""
     base = (api_base or get_api_base()).rstrip("/")
     raw = _get_json(f"{base}/stores")
     stores = []
@@ -42,7 +39,6 @@ def fetch_deals(
     sort_by: str = "Deal Rating",
     api_base: str | None = None,
 ) -> list[dict[str, Any]]:
-    """Fetch live PC game deals from CheapShark."""
     base = (api_base or get_api_base()).rstrip("/")
     params: dict[str, Any] = {
         "pageSize": max(1, min(limit, 60)),

@@ -1,5 +1,3 @@
-"""Daily deal snapshot exporter, digest formatter, and optional Discord notifier."""
-
 from __future__ import annotations
 
 import csv
@@ -29,7 +27,6 @@ def format_digest(deals: list[dict], limit: int = 8) -> str:
 
 
 def write_daily_snapshots(deals: list[dict], out_dir: Path | None = None) -> tuple[Path, Path]:
-    """Write live CSV and Markdown snapshots for repository tracking."""
     target_dir = out_dir or (PROJECT_ROOT / "data")
     target_dir.mkdir(parents=True, exist_ok=True)
 

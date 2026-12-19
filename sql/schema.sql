@@ -1,4 +1,3 @@
--- PC Game Deal & Price-History Scout Schema (SQLite / ANSI SQL compatible)
 PRAGMA foreign_keys = ON;
 
 CREATE TABLE IF NOT EXISTS stores (
@@ -58,7 +57,6 @@ CREATE INDEX IF NOT EXISTS idx_snapshots_game_time ON price_snapshots(game_id, c
 CREATE INDEX IF NOT EXISTS idx_snapshots_price ON price_snapshots(sale_price ASC, savings_pct DESC);
 CREATE INDEX IF NOT EXISTS idx_games_title ON games(title);
 
--- View: Latest snapshot per (game, store) enriched with all-time historical low & price delta
 CREATE VIEW IF NOT EXISTS v_latest_deals AS
 WITH windowed AS (
     SELECT

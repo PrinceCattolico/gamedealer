@@ -1,5 +1,3 @@
--- Realistic sample multi-snapshot seed data for offline demo & SQL analytics testing
-
 INSERT OR IGNORE INTO stores (store_id, store_name, is_active) VALUES
 ('1', 'Steam', 1),
 ('7', 'GOG', 1),
@@ -16,7 +14,6 @@ INSERT OR IGNORE INTO games (game_id, title, steam_app_id, metacritic_score, ste
 ('188912', 'Celeste', '504230', 88, 97),
 ('255101', 'Balatro', '2379780', 90, 97);
 
--- Historical snapshots across dates to showcase LAG() & MIN() OVER window analytics
 INSERT INTO price_snapshots (game_id, store_id, deal_id, sale_price, normal_price, savings_pct, deal_rating, captured_at) VALUES
 ('218889', '1',  'demo-hades-1', 14.99, 24.99, 40.0, 8.2, '2026-10-01T12:00:00Z'),
 ('218889', '1',  'demo-hades-2', 12.49, 24.99, 50.0, 8.9, '2026-11-15T12:00:00Z'),

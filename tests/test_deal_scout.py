@@ -1,5 +1,3 @@
-"""Unit tests for PC Game Deal & Price-History Scout."""
-
 from __future__ import annotations
 
 import tempfile
@@ -29,7 +27,6 @@ class TestDealScout(unittest.TestCase):
         inserted = seed_demo_data(self.db_path)
         self.assertGreaterEqual(inserted, 10)
 
-        # Verify all-time low & LAG price delta on Hades
         hades_deals = query_deals(search="Hades", store_name="Steam", db_path=self.db_path)
         self.assertEqual(len(hades_deals), 1)
         hades = hades_deals[0]
@@ -37,7 +34,6 @@ class TestDealScout(unittest.TestCase):
         self.assertEqual(hades["is_all_time_low"], 1)
         self.assertLess(hades["price_delta"], 0.0)
 
-        # Verify Hollow Knight on Steam went UP from 7.49 to 10.49 (not ATL on Steam)
         hk_steam = query_deals(search="Hollow Knight", store_name="Steam", db_path=self.db_path)[0]
         self.assertEqual(hk_steam["is_all_time_low"], 0)
         self.assertGreater(hk_steam["price_delta"], 0.0)
@@ -73,7 +69,6 @@ class TestDealScout(unittest.TestCase):
         self.assertEqual(len(snapshots), 3)
         self.assertEqual(snapshots[-1]["sale_price"], 19.99)
 
-        # Cyberpunk watchlist target ($20) should now be HIT
         matches = {m["game_title_query"]: m for m in run_named_query("watchlist_matches", self.db_path)}
         self.assertEqual(matches["Cyberpunk 2077"]["target_hit"], 1)
 

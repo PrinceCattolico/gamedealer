@@ -1,5 +1,3 @@
-"""Command-line interface for PC Game Deal & Price-History Scout."""
-
 from __future__ import annotations
 
 import argparse

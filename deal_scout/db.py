@@ -1,5 +1,3 @@
-"""SQLite storage, ingestion, and SQL analytics for PC Game Deal Scout."""
-
 from __future__ import annotations
 
 from contextlib import contextmanager
@@ -80,7 +78,6 @@ def ingest_stores(stores: list[dict[str, Any]], db_path: str | Path | None = Non
 
 
 def ingest_deals(deals: list[dict[str, Any]], db_path: str | Path | None = None) -> int:
-    """Persist fetched game deals as new time-series price snapshots."""
     init_db(db_path)
     inserted = 0
     with connect(db_path) as conn:
@@ -158,7 +155,6 @@ def remove_watchlist_item(watchlist_id: int, db_path: str | Path | None = None) 
 
 
 def record_watchlist_alerts(db_path: str | Path | None = None) -> int:
-    """Log newly triggered price alerts for watchlist targets currently met."""
     matches = run_named_query("watchlist_matches", db_path)
     logged = 0
     with connect(db_path) as conn:

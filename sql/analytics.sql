@@ -1,7 +1,5 @@
--- Showcase SQL Analytics Queries for PC Game Deal & Price-History Scout
-
 -- [query: all_time_lows]
--- Finds current deals that are genuinely at or below their all-time tracked historical low
+
 SELECT
     game_id,
     title,
@@ -19,7 +17,7 @@ WHERE is_all_time_low = 1
 ORDER BY savings_pct DESC, deal_rating DESC;
 
 -- [query: watchlist_matches]
--- Matches user watchlist targets against the best current live deal per game
+
 WITH best_current AS (
     SELECT
         game_id,
@@ -56,7 +54,7 @@ LEFT JOIN best_current bc
 ORDER BY target_hit DESC, diff_from_target ASC;
 
 -- [query: store_leaderboard]
--- Compares stores by tracked deal count, average discount %, and all-time-low count
+
 SELECT
     store_name,
     COUNT(*) AS active_deals,
@@ -69,7 +67,7 @@ GROUP BY store_id, store_name
 ORDER BY all_time_low_deals DESC, avg_savings_pct DESC;
 
 -- [query: biggest_recent_drops]
--- Uses LAG()-computed price_delta to spot games whose price just dropped
+
 SELECT
     game_id,
     title,

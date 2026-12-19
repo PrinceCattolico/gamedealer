@@ -1,5 +1,3 @@
-"""Flask web dashboard for PC Game Deal & Price-History Scout."""
-
 from __future__ import annotations
 
 import csv
