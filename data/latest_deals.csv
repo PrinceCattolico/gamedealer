@@ -1,26 +1,26 @@
 game_id,title,store_name,sale_price,normal_price,savings_pct,historical_low,is_all_time_low,steam_rating_pct
-319022,Fortune Seller,Epic Games Store,0.0,6.99,100.0,0.0,1,85
+324208,Sea of Stars: Sunset Edition,Epic Games Store,0.0,34.99,100.0,0.0,1,88
 152332,Battlefield 1,Steam,1.99,39.99,95.0,1.99,1,86
+158443,Shadow Tactics: Blades of the Shogun,WinGameStore,2.49,39.99,93.8,2.49,1,94
 165849,The Incredible Adventures of Van Helsing Anthology,GameBillet,5.95,74.99,92.1,5.95,1,79
 252842,LEGO Star Wars: The Skywalker Saga Galactic Edition,GameBillet,5.77,69.99,91.8,5.77,1,90
 191039,Fell Seal: Arbiter's Mark,WinGameStore,2.49,29.99,91.7,2.49,1,88
 237067,Middle-earth: The Shadow Bundle,GameBillet,5.9,69.99,91.6,5.9,1,90
+220402,Riders Republic,GreenManGaming,3.48,39.99,91.3,3.48,1,82
 193934,Alan Wake,GOG,1.49,14.99,90.1,1.49,1,88
 291975,Dying Light 2: Stay Human Digital Extras Edition,GameBillet,6.95,69.99,90.1,6.95,1,79
+97082,Call of Juarez: Gunslinger,GameBillet,1.5,14.99,90.0,1.5,1,94
 102249,Deus Ex: Human Revolution - Director's Cut,Steam,1.99,19.99,90.0,1.99,1,91
 102249,Deus Ex: Human Revolution - Director's Cut,WinGameStore,1.99,19.99,90.0,1.99,1,91
 102249,Deus Ex: Human Revolution - Director's Cut,IndieGala,1.99,19.99,90.0,1.99,1,91
-1547,The Book of Unwritten Tales,WinGameStore,1.99,19.95,90.0,1.99,1,90
 225870,Tainted Grail: Conquest,GOG,1.99,19.99,90.0,1.99,1,89
 256932,Aces and Adventures,GameBillet,2.0,19.99,90.0,2.0,1,88
-143165,Deus Ex: Mankind Divided,WinGameStore,2.99,29.99,90.0,2.99,1,75
 147415,GUILTY GEAR Xrd -SIGN-,IndieGala,2.99,29.99,90.0,2.99,1,92
 220484,Against the Storm,Steam,2.99,29.99,90.0,2.99,1,95
-96246,Prison Architect,GreenManGaming,3.0,29.99,90.0,3.0,1,88
 146697,Divinity: Original Sin - Enhanced Edition,Steam,3.99,39.99,90.0,3.99,1,86
-158443,Shadow Tactics: Blades of the Shogun,WinGameStore,3.99,39.99,90.0,3.99,1,94
 227942,Disco Elysium - The Final Cut,Steam,3.99,39.99,90.0,3.99,1,92
 227763,F.I.S.H.,Epic Games Store,9.99,99.99,90.0,9.99,1,95
+188115,Wreckfest,WinGameStore,3.49,29.99,88.4,3.49,1,87
 287,IL-2 Sturmovik: 1946,WinGameStore,1.19,9.99,88.1,1.19,1,87
 294704,Mindcop,Gamesplanet,1.91,14.99,87.3,1.91,1,93
 170108,Dishonored Complete Collection,GreenManGaming,13.28,79.99,83.4,13.28,1,92
@@ -32,10 +32,10 @@ game_id,title,store_name,sale_price,normal_price,savings_pct,historical_low,is_a
 165849,The Incredible Adventures of Van Helsing Anthology,WinGameStore,6.29,74.99,91.6,5.95,0,79
 165849,The Incredible Adventures of Van Helsing Anthology,Gamesplanet,6.4,74.99,91.5,5.95,0,79
 237067,Middle-earth: The Shadow Bundle,GOG,7.49,79.98,90.6,5.9,0,90
+191039,Fell Seal: Arbiter's Mark,GamersGate,3.0,29.99,90.0,2.49,0,88
 237067,Middle-earth: The Shadow Bundle,WinGameStore,6.99,69.99,90.0,5.9,0,90
 252842,LEGO Star Wars: The Skywalker Saga Galactic Edition,WinGameStore,6.99,69.99,90.0,5.77,0,90
 291975,Dying Light 2: Stay Human Digital Extras Edition,Epic Games Store,6.99,69.99,90.0,6.95,0,79
 291975,Dying Light 2: Stay Human Digital Extras Edition,IndieGala,6.99,69.99,90.0,6.95,0,79
-170108,Dishonored Complete Collection,Gamesplanet,14.65,79.99,81.7,13.28,0,92
 128,BioShock,IndieGala,3.99,19.99,80.0,3.35,0,93
 227942,Disco Elysium - The Final Cut,WinGameStore,8.99,39.99,77.5,3.99,0,92
