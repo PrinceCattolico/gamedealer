@@ -1,9 +1,9 @@
-# Daily PC Game Deals Snapshot (2026-12-24)
+# Daily PC Game Deals Snapshot (2026-12-25)
 
 | Game | Store | Sale | Normal | Save | Tracked Low | Steam Rating |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| Sea of Stars: Sunset Edition | Epic Games Store | $0.00 | $34.99 | -100% | $0.00 | 88% |
 | Battlefield 1 | Steam | $1.99 | $39.99 | -95% | $1.99 | 86% |
+| Zombie Army 4: Dead War | GamersGate | $2.50 | $49.99 | -95% | $2.50 | 86% |
 | Shadow Tactics: Blades of the Shogun | WinGameStore | $2.49 | $39.99 | -94% | $2.49 | 94% |
 | The Incredible Adventures of Van Helsing Anthology | GameBillet | $5.95 | $74.99 | -92% | $5.95 | 79% |
 | LEGO Star Wars: The Skywalker Saga Galactic Edition | GameBillet | $5.77 | $69.99 | -92% | $5.77 | 90% |
