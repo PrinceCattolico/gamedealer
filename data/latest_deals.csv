@@ -1,41 +1,41 @@
 game_id,title,store_name,sale_price,normal_price,savings_pct,historical_low,is_all_time_low,steam_rating_pct
+302647,UNBEATABLE,Epic Games Store,0.0,27.99,100.0,0.0,1,93
 152332,Battlefield 1,Steam,1.99,39.99,95.0,1.99,1,86
 206403,Zombie Army 4: Dead War,GamersGate,2.5,49.99,95.0,2.5,1,86
 158443,Shadow Tactics: Blades of the Shogun,WinGameStore,2.49,39.99,93.8,2.49,1,94
-165849,The Incredible Adventures of Van Helsing Anthology,GameBillet,5.95,74.99,92.1,5.95,1,79
+256932,Aces and Adventures,GameBillet,1.44,19.99,92.8,1.44,1,88
+265818,RoboCop: Rogue City,GreenManGaming,2.92,39.99,92.7,2.92,1,86
+165849,The Incredible Adventures of Van Helsing Anthology,GameBillet,5.98,74.99,92.0,5.98,1,79
 252842,LEGO Star Wars: The Skywalker Saga Galactic Edition,GameBillet,5.77,69.99,91.8,5.77,1,90
 191039,Fell Seal: Arbiter's Mark,WinGameStore,2.49,29.99,91.7,2.49,1,88
 237067,Middle-earth: The Shadow Bundle,GameBillet,5.9,69.99,91.6,5.9,1,90
-220402,Riders Republic,GreenManGaming,3.48,39.99,91.3,3.48,1,82
-193934,Alan Wake,GOG,1.49,14.99,90.1,1.49,1,88
+97082,Call of Juarez: Gunslinger,GameBillet,1.29,14.99,91.4,1.29,1,94
+147415,GUILTY GEAR Xrd -SIGN-,GameBillet,2.69,29.99,91.0,2.69,1,92
+204666,WRC 8 FIA World Rally Championship,GameBillet,2.69,29.99,91.0,2.69,1,77
+256980,Chef Life: A Restaurant Simulator,GameBillet,2.69,29.99,91.0,2.69,1,81
 291975,Dying Light 2: Stay Human Digital Extras Edition,GameBillet,6.95,69.99,90.1,6.95,1,79
-97082,Call of Juarez: Gunslinger,GameBillet,1.5,14.99,90.0,1.5,1,94
-102249,Deus Ex: Human Revolution - Director's Cut,Steam,1.99,19.99,90.0,1.99,1,91
 102249,Deus Ex: Human Revolution - Director's Cut,WinGameStore,1.99,19.99,90.0,1.99,1,91
 102249,Deus Ex: Human Revolution - Director's Cut,IndieGala,1.99,19.99,90.0,1.99,1,91
 225870,Tainted Grail: Conquest,GOG,1.99,19.99,90.0,1.99,1,89
-256932,Aces and Adventures,GameBillet,2.0,19.99,90.0,2.0,1,88
-147415,GUILTY GEAR Xrd -SIGN-,IndieGala,2.99,29.99,90.0,2.99,1,92
-220484,Against the Storm,Steam,2.99,29.99,90.0,2.99,1,95
+220484,Against the Storm,Steam,2.99,29.99,90.0,2.99,1,94
 146697,Divinity: Original Sin - Enhanced Edition,Steam,3.99,39.99,90.0,3.99,1,86
 227942,Disco Elysium - The Final Cut,Steam,3.99,39.99,90.0,3.99,1,92
 227763,F.I.S.H.,Epic Games Store,9.99,99.99,90.0,9.99,1,95
-188115,Wreckfest,WinGameStore,3.49,29.99,88.4,3.49,1,87
 287,IL-2 Sturmovik: 1946,WinGameStore,1.19,9.99,88.1,1.19,1,87
-294704,Mindcop,Gamesplanet,1.91,14.99,87.3,1.91,1,93
+287946,The Holy Gosh Darn,GameBillet,2.9,19.99,85.5,2.9,1,95
+249810,Lost in Play,GameBillet,3.0,19.99,85.0,3.0,1,97
 170108,Dishonored Complete Collection,GreenManGaming,13.28,79.99,83.4,13.28,1,92
 128,BioShock,GameBillet,3.35,19.99,83.2,3.35,1,93
-59,Half-Life 2,Steam,1.99,9.99,80.1,1.99,1,97
+215382,Huntdown,GameBillet,3.46,19.99,82.7,3.46,1,94
+212722,Resident Evil 2,GameBillet,7.18,39.99,82.0,7.18,1,96
 75,Half-Life,Steam,1.99,9.99,80.1,1.99,1,96
-315249,Rhell: Warped Worlds and Troubled Times,Steam,7.36,34.98,79.0,7.36,1,94
+106762,Resident Evil 4,GameBillet,8.97,39.99,77.6,8.97,1,96
 252842,LEGO Star Wars: The Skywalker Saga Galactic Edition,GreenManGaming,5.81,69.99,91.7,5.77,0,90
-165849,The Incredible Adventures of Van Helsing Anthology,WinGameStore,6.29,74.99,91.6,5.95,0,79
-165849,The Incredible Adventures of Van Helsing Anthology,Gamesplanet,6.4,74.99,91.5,5.95,0,79
+165849,The Incredible Adventures of Van Helsing Anthology,WinGameStore,6.29,74.99,91.6,5.98,0,79
+165849,The Incredible Adventures of Van Helsing Anthology,Gamesplanet,6.4,74.99,91.5,5.98,0,79
 237067,Middle-earth: The Shadow Bundle,GOG,7.49,79.98,90.6,5.9,0,90
-191039,Fell Seal: Arbiter's Mark,GamersGate,3.0,29.99,90.0,2.49,0,88
 237067,Middle-earth: The Shadow Bundle,WinGameStore,6.99,69.99,90.0,5.9,0,90
 252842,LEGO Star Wars: The Skywalker Saga Galactic Edition,WinGameStore,6.99,69.99,90.0,5.77,0,90
 291975,Dying Light 2: Stay Human Digital Extras Edition,Epic Games Store,6.99,69.99,90.0,6.95,0,79
 291975,Dying Light 2: Stay Human Digital Extras Edition,IndieGala,6.99,69.99,90.0,6.95,0,79
-128,BioShock,IndieGala,3.99,19.99,80.0,3.35,0,93
 227942,Disco Elysium - The Final Cut,WinGameStore,8.99,39.99,77.5,3.99,0,92
