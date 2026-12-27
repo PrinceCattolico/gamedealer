@@ -1,8 +1,7 @@
-# Daily PC Game Deals Snapshot (2026-12-26)
+# Daily PC Game Deals Snapshot (2026-12-27)
 
 | Game | Store | Sale | Normal | Save | Tracked Low | Steam Rating |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| UNBEATABLE | Epic Games Store | $0.00 | $27.99 | -100% | $0.00 | 93% |
 | Battlefield 1 | Steam | $1.99 | $39.99 | -95% | $1.99 | 86% |
 | Zombie Army 4: Dead War | GamersGate | $2.50 | $49.99 | -95% | $2.50 | 86% |
 | Shadow Tactics: Blades of the Shogun | WinGameStore | $2.49 | $39.99 | -94% | $2.49 | 94% |
@@ -13,6 +12,7 @@
 | Fell Seal: Arbiter's Mark | WinGameStore | $2.49 | $29.99 | -92% | $2.49 | 88% |
 | Middle-earth: The Shadow Bundle | GameBillet | $5.90 | $69.99 | -92% | $5.90 | 90% |
 | Call of Juarez: Gunslinger | GameBillet | $1.29 | $14.99 | -91% | $1.29 | 94% |
+| Riders Republic | GreenManGaming | $3.48 | $39.99 | -91% | $3.48 | 82% |
 | GUILTY GEAR Xrd -SIGN- | GameBillet | $2.69 | $29.99 | -91% | $2.69 | 92% |
 | WRC 8 FIA World Rally Championship | GameBillet | $2.69 | $29.99 | -91% | $2.69 | 77% |
 | Chef Life: A Restaurant Simulator | GameBillet | $2.69 | $29.99 | -91% | $2.69 | 81% |

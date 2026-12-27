@@ -1,5 +1,4 @@
 game_id,title,store_name,sale_price,normal_price,savings_pct,historical_low,is_all_time_low,steam_rating_pct
-302647,UNBEATABLE,Epic Games Store,0.0,27.99,100.0,0.0,1,93
 152332,Battlefield 1,Steam,1.99,39.99,95.0,1.99,1,86
 206403,Zombie Army 4: Dead War,GamersGate,2.5,49.99,95.0,2.5,1,86
 158443,Shadow Tactics: Blades of the Shogun,WinGameStore,2.49,39.99,93.8,2.49,1,94
@@ -10,6 +9,7 @@ game_id,title,store_name,sale_price,normal_price,savings_pct,historical_low,is_a
 191039,Fell Seal: Arbiter's Mark,WinGameStore,2.49,29.99,91.7,2.49,1,88
 237067,Middle-earth: The Shadow Bundle,GameBillet,5.9,69.99,91.6,5.9,1,90
 97082,Call of Juarez: Gunslinger,GameBillet,1.29,14.99,91.4,1.29,1,94
+220402,Riders Republic,GreenManGaming,3.48,39.99,91.3,3.48,1,82
 147415,GUILTY GEAR Xrd -SIGN-,GameBillet,2.69,29.99,91.0,2.69,1,92
 204666,WRC 8 FIA World Rally Championship,GameBillet,2.69,29.99,91.0,2.69,1,77
 256980,Chef Life: A Restaurant Simulator,GameBillet,2.69,29.99,91.0,2.69,1,81
