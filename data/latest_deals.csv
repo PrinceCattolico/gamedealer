@@ -1,4 +1,5 @@
 game_id,title,store_name,sale_price,normal_price,savings_pct,historical_low,is_all_time_low,steam_rating_pct
+218721,The Survivalists,Epic Games Store,0.0,24.99,100.0,0.0,1,75
 158443,Shadow Tactics: Blades of the Shogun,WinGameStore,2.49,39.99,93.8,2.49,1,94
 256932,Aces and Adventures,GameBillet,1.44,19.99,92.8,1.44,1,88
 265818,RoboCop: Rogue City,GreenManGaming,2.92,39.99,92.7,2.92,1,86
@@ -6,7 +7,7 @@ game_id,title,store_name,sale_price,normal_price,savings_pct,historical_low,is_a
 252842,LEGO Star Wars: The Skywalker Saga Galactic Edition,GameBillet,5.77,69.99,91.8,5.77,1,90
 237067,Middle-earth: The Shadow Bundle,GameBillet,5.9,69.99,91.6,5.9,1,90
 97082,Call of Juarez: Gunslinger,GameBillet,1.29,14.99,91.4,1.29,1,94
-220402,Riders Republic,GreenManGaming,3.48,39.99,91.3,3.48,1,82
+151705,Stellaris,GameBillet,3.56,39.99,91.1,3.56,1,83
 147415,GUILTY GEAR Xrd -SIGN-,GameBillet,2.69,29.99,91.0,2.69,1,92
 204666,WRC 8 FIA World Rally Championship,GameBillet,2.69,29.99,91.0,2.69,1,77
 291975,Dying Light 2: Stay Human Digital Extras Edition,GameBillet,6.95,69.99,90.1,6.95,1,79
@@ -19,7 +20,6 @@ game_id,title,store_name,sale_price,normal_price,savings_pct,historical_low,is_a
 227942,Disco Elysium - The Final Cut,Steam,3.99,39.99,90.0,3.99,1,92
 246569,Old World,Gamesplanet,3.99,39.99,90.0,3.99,1,84
 198016,A Plague Tale: Innocence,GamersGate,4.0,39.99,90.0,4.0,1,92
-227763,F.I.S.H.,Epic Games Store,9.99,99.99,90.0,9.99,1,92
 234770,Tails of Iron,GamersGate,3.0,24.99,88.0,3.0,1,88
 206247,Darksiders Genesis,Gamesplanet,3.76,29.99,87.5,3.76,1,84
 217049,Othercide,Gamesplanet,3.99,29.99,86.7,3.99,1,82

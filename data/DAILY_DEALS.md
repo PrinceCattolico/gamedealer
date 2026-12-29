@@ -1,7 +1,8 @@
-# Daily PC Game Deals Snapshot (2026-12-28)
+# Daily PC Game Deals Snapshot (2026-12-29)
 
 | Game | Store | Sale | Normal | Save | Tracked Low | Steam Rating |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| The Survivalists | Epic Games Store | $0.00 | $24.99 | -100% | $0.00 | 75% |
 | Shadow Tactics: Blades of the Shogun | WinGameStore | $2.49 | $39.99 | -94% | $2.49 | 94% |
 | Aces and Adventures | GameBillet | $1.44 | $19.99 | -93% | $1.44 | 88% |
 | RoboCop: Rogue City | GreenManGaming | $2.92 | $39.99 | -93% | $2.92 | 86% |
@@ -9,7 +10,7 @@
 | LEGO Star Wars: The Skywalker Saga Galactic Edition | GameBillet | $5.77 | $69.99 | -92% | $5.77 | 90% |
 | Middle-earth: The Shadow Bundle | GameBillet | $5.90 | $69.99 | -92% | $5.90 | 90% |
 | Call of Juarez: Gunslinger | GameBillet | $1.29 | $14.99 | -91% | $1.29 | 94% |
-| Riders Republic | GreenManGaming | $3.48 | $39.99 | -91% | $3.48 | 82% |
+| Stellaris | GameBillet | $3.56 | $39.99 | -91% | $3.56 | 83% |
 | GUILTY GEAR Xrd -SIGN- | GameBillet | $2.69 | $29.99 | -91% | $2.69 | 92% |
 | WRC 8 FIA World Rally Championship | GameBillet | $2.69 | $29.99 | -91% | $2.69 | 77% |
 | Dying Light 2: Stay Human Digital Extras Edition | GameBillet | $6.95 | $69.99 | -90% | $6.95 | 79% |
@@ -22,7 +23,6 @@
 | Disco Elysium - The Final Cut | Steam | $3.99 | $39.99 | -90% | $3.99 | 92% |
 | Old World | Gamesplanet | $3.99 | $39.99 | -90% | $3.99 | 84% |
 | A Plague Tale: Innocence | GamersGate | $4.00 | $39.99 | -90% | $4.00 | 92% |
-| F.I.S.H. | Epic Games Store | $9.99 | $99.99 | -90% | $9.99 | 92% |
 | Tails of Iron | GamersGate | $3.00 | $24.99 | -88% | $3.00 | 88% |
 | Darksiders Genesis | Gamesplanet | $3.76 | $29.99 | -88% | $3.76 | 84% |
 | Othercide | Gamesplanet | $3.99 | $29.99 | -87% | $3.99 | 82% |
