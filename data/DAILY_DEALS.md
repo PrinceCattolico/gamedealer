@@ -1,8 +1,7 @@
-# Daily PC Game Deals Snapshot (2026-12-30)
+# Daily PC Game Deals Snapshot (2026-12-31)
 
 | Game | Store | Sale | Normal | Save | Tracked Low | Steam Rating |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
-| Another Crabs Treasure | Epic Games Store | $0.00 | $29.99 | -100% | $0.00 | 94% |
 | Shadow Tactics: Blades of the Shogun | WinGameStore | $2.49 | $39.99 | -94% | $2.49 | 94% |
 | Aces and Adventures | GameBillet | $1.44 | $19.99 | -93% | $1.44 | 88% |
 | WRC 9 FIA World Rally Championship | GreenManGaming | $2.92 | $39.99 | -93% | $2.92 | 79% |
@@ -10,6 +9,7 @@
 | The Incredible Adventures of Van Helsing Anthology | GameBillet | $5.98 | $74.99 | -92% | $5.98 | 79% |
 | LEGO Star Wars: The Skywalker Saga Galactic Edition | GameBillet | $5.77 | $69.99 | -92% | $5.77 | 90% |
 | Middle-earth: The Shadow Bundle | GameBillet | $5.90 | $69.99 | -92% | $5.90 | 90% |
+| Riders Republic | GreenManGaming | $3.48 | $39.99 | -91% | $3.48 | 82% |
 | Stellaris | GameBillet | $3.56 | $39.99 | -91% | $3.56 | 83% |
 | GUILTY GEAR Xrd -SIGN- | GameBillet | $2.69 | $29.99 | -91% | $2.69 | 92% |
 | WRC 8 FIA World Rally Championship | GameBillet | $2.69 | $29.99 | -91% | $2.69 | 77% |
